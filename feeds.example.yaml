@@ -1,0 +1,27 @@
+# Sample BlogWatcher feed configuration
+feeds:
+  - url: https://blog.opentower.dev/rss/
+    name: OpenTower Blog
+    tags: [ai, open-source]
+
+  - url: https://hnrss.org/frontpage
+    name: Hacker News
+    tags: [tech, news]
+
+  - url: https://openai.com/blog/rss.xml
+    name: OpenAI Blog
+    tags: [ai, research]
+
+delivery:
+  telegram:
+    enabled: false
+    bot_token: ${TELEGRAM_BOT_TOKEN}
+    chat_id: ${TELEGRAM_CHAT_ID}
+  discord:
+    enabled: false
+    webhook_url: ${DISCORD_WEBHOOK_URL}
+
+mimo:
+  api_url: https://opengateway.gitlawb.com/v1/xiaomi-mimo
+  model: xiaomi-mimo
+  max_tokens: 512
